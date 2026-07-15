@@ -1,0 +1,647 @@
+{
+  "yieldCurveHistory": [
+    {
+      "snapshot": "FY2022 year-end (2022-12-30)",
+      "maturity_label": "1 Mo",
+      "maturity_years": 0.0833333333333333,
+      "yield_pct": 4.12
+    },
+    {
+      "snapshot": "FY2022 year-end (2022-12-30)",
+      "maturity_label": "2 Mo",
+      "maturity_years": 0.1666666666666666,
+      "yield_pct": 4.41
+    },
+    {
+      "snapshot": "FY2022 year-end (2022-12-30)",
+      "maturity_label": "3 Mo",
+      "maturity_years": 0.25,
+      "yield_pct": 4.42
+    },
+    {
+      "snapshot": "FY2022 year-end (2022-12-30)",
+      "maturity_label": "6 Mo",
+      "maturity_years": 0.5,
+      "yield_pct": 4.76
+    },
+    {
+      "snapshot": "FY2022 year-end (2022-12-30)",
+      "maturity_label": "1 Yr",
+      "maturity_years": 1.0,
+      "yield_pct": 4.73
+    },
+    {
+      "snapshot": "FY2022 year-end (2022-12-30)",
+      "maturity_label": "2 Yr",
+      "maturity_years": 2.0,
+      "yield_pct": 4.41
+    },
+    {
+      "snapshot": "FY2022 year-end (2022-12-30)",
+      "maturity_label": "3 Yr",
+      "maturity_years": 3.0,
+      "yield_pct": 4.22
+    },
+    {
+      "snapshot": "FY2022 year-end (2022-12-30)",
+      "maturity_label": "5 Yr",
+      "maturity_years": 5.0,
+      "yield_pct": 3.99
+    },
+    {
+      "snapshot": "FY2022 year-end (2022-12-30)",
+      "maturity_label": "7 Yr",
+      "maturity_years": 7.0,
+      "yield_pct": 3.96
+    },
+    {
+      "snapshot": "FY2022 year-end (2022-12-30)",
+      "maturity_label": "10 Yr",
+      "maturity_years": 10.0,
+      "yield_pct": 3.88
+    },
+    {
+      "snapshot": "FY2022 year-end (2022-12-30)",
+      "maturity_label": "20 Yr",
+      "maturity_years": 20.0,
+      "yield_pct": 4.14
+    },
+    {
+      "snapshot": "FY2022 year-end (2022-12-30)",
+      "maturity_label": "30 Yr",
+      "maturity_years": 30.0,
+      "yield_pct": 3.97
+    },
+    {
+      "snapshot": "FY2023 year-end (2023-12-29)",
+      "maturity_label": "1 Mo",
+      "maturity_years": 0.0833333333333333,
+      "yield_pct": 5.6
+    },
+    {
+      "snapshot": "FY2023 year-end (2023-12-29)",
+      "maturity_label": "2 Mo",
+      "maturity_years": 0.1666666666666666,
+      "yield_pct": 5.59
+    },
+    {
+      "snapshot": "FY2023 year-end (2023-12-29)",
+      "maturity_label": "3 Mo",
+      "maturity_years": 0.25,
+      "yield_pct": 5.4
+    },
+    {
+      "snapshot": "FY2023 year-end (2023-12-29)",
+      "maturity_label": "6 Mo",
+      "maturity_years": 0.5,
+      "yield_pct": 5.26
+    },
+    {
+      "snapshot": "FY2023 year-end (2023-12-29)",
+      "maturity_label": "1 Yr",
+      "maturity_years": 1.0,
+      "yield_pct": 4.79
+    },
+    {
+      "snapshot": "FY2023 year-end (2023-12-29)",
+      "maturity_label": "2 Yr",
+      "maturity_years": 2.0,
+      "yield_pct": 4.23
+    },
+    {
+      "snapshot": "FY2023 year-end (2023-12-29)",
+      "maturity_label": "3 Yr",
+      "maturity_years": 3.0,
+      "yield_pct": 4.01
+    },
+    {
+      "snapshot": "FY2023 year-end (2023-12-29)",
+      "maturity_label": "5 Yr",
+      "maturity_years": 5.0,
+      "yield_pct": 3.84
+    },
+    {
+      "snapshot": "FY2023 year-end (2023-12-29)",
+      "maturity_label": "7 Yr",
+      "maturity_years": 7.0,
+      "yield_pct": 3.88
+    },
+    {
+      "snapshot": "FY2023 year-end (2023-12-29)",
+      "maturity_label": "10 Yr",
+      "maturity_years": 10.0,
+      "yield_pct": 3.88
+    },
+    {
+      "snapshot": "FY2023 year-end (2023-12-29)",
+      "maturity_label": "20 Yr",
+      "maturity_years": 20.0,
+      "yield_pct": 4.2
+    },
+    {
+      "snapshot": "FY2023 year-end (2023-12-29)",
+      "maturity_label": "30 Yr",
+      "maturity_years": 30.0,
+      "yield_pct": 4.03
+    },
+    {
+      "snapshot": "FY2024 year-end (2024-12-31)",
+      "maturity_label": "1 Mo",
+      "maturity_years": 0.0833333333333333,
+      "yield_pct": 4.4
+    },
+    {
+      "snapshot": "FY2024 year-end (2024-12-31)",
+      "maturity_label": "2 Mo",
+      "maturity_years": 0.1666666666666666,
+      "yield_pct": 4.39
+    },
+    {
+      "snapshot": "FY2024 year-end (2024-12-31)",
+      "maturity_label": "3 Mo",
+      "maturity_years": 0.25,
+      "yield_pct": 4.37
+    },
+    {
+      "snapshot": "FY2024 year-end (2024-12-31)",
+      "maturity_label": "6 Mo",
+      "maturity_years": 0.5,
+      "yield_pct": 4.24
+    },
+    {
+      "snapshot": "FY2024 year-end (2024-12-31)",
+      "maturity_label": "1 Yr",
+      "maturity_years": 1.0,
+      "yield_pct": 4.16
+    },
+    {
+      "snapshot": "FY2024 year-end (2024-12-31)",
+      "maturity_label": "2 Yr",
+      "maturity_years": 2.0,
+      "yield_pct": 4.25
+    },
+    {
+      "snapshot": "FY2024 year-end (2024-12-31)",
+      "maturity_label": "3 Yr",
+      "maturity_years": 3.0,
+      "yield_pct": 4.27
+    },
+    {
+      "snapshot": "FY2024 year-end (2024-12-31)",
+      "maturity_label": "5 Yr",
+      "maturity_years": 5.0,
+      "yield_pct": 4.38
+    },
+    {
+      "snapshot": "FY2024 year-end (2024-12-31)",
+      "maturity_label": "7 Yr",
+      "maturity_years": 7.0,
+      "yield_pct": 4.48
+    },
+    {
+      "snapshot": "FY2024 year-end (2024-12-31)",
+      "maturity_label": "10 Yr",
+      "maturity_years": 10.0,
+      "yield_pct": 4.58
+    },
+    {
+      "snapshot": "FY2024 year-end (2024-12-31)",
+      "maturity_label": "20 Yr",
+      "maturity_years": 20.0,
+      "yield_pct": 4.86
+    },
+    {
+      "snapshot": "FY2024 year-end (2024-12-31)",
+      "maturity_label": "30 Yr",
+      "maturity_years": 30.0,
+      "yield_pct": 4.78
+    },
+    {
+      "snapshot": "FY2025 year-end (2025-12-31)",
+      "maturity_label": "1 Mo",
+      "maturity_years": 0.0833333333333333,
+      "yield_pct": 3.74
+    },
+    {
+      "snapshot": "FY2025 year-end (2025-12-31)",
+      "maturity_label": "2 Mo",
+      "maturity_years": 0.1666666666666666,
+      "yield_pct": 3.67
+    },
+    {
+      "snapshot": "FY2025 year-end (2025-12-31)",
+      "maturity_label": "3 Mo",
+      "maturity_years": 0.25,
+      "yield_pct": 3.67
+    },
+    {
+      "snapshot": "FY2025 year-end (2025-12-31)",
+      "maturity_label": "6 Mo",
+      "maturity_years": 0.5,
+      "yield_pct": 3.59
+    },
+    {
+      "snapshot": "FY2025 year-end (2025-12-31)",
+      "maturity_label": "1 Yr",
+      "maturity_years": 1.0,
+      "yield_pct": 3.48
+    },
+    {
+      "snapshot": "FY2025 year-end (2025-12-31)",
+      "maturity_label": "2 Yr",
+      "maturity_years": 2.0,
+      "yield_pct": 3.47
+    },
+    {
+      "snapshot": "FY2025 year-end (2025-12-31)",
+      "maturity_label": "3 Yr",
+      "maturity_years": 3.0,
+      "yield_pct": 3.55
+    },
+    {
+      "snapshot": "FY2025 year-end (2025-12-31)",
+      "maturity_label": "5 Yr",
+      "maturity_years": 5.0,
+      "yield_pct": 3.73
+    },
+    {
+      "snapshot": "FY2025 year-end (2025-12-31)",
+      "maturity_label": "7 Yr",
+      "maturity_years": 7.0,
+      "yield_pct": 3.94
+    },
+    {
+      "snapshot": "FY2025 year-end (2025-12-31)",
+      "maturity_label": "10 Yr",
+      "maturity_years": 10.0,
+      "yield_pct": 4.18
+    },
+    {
+      "snapshot": "FY2025 year-end (2025-12-31)",
+      "maturity_label": "20 Yr",
+      "maturity_years": 20.0,
+      "yield_pct": 4.79
+    },
+    {
+      "snapshot": "FY2025 year-end (2025-12-31)",
+      "maturity_label": "30 Yr",
+      "maturity_years": 30.0,
+      "yield_pct": 4.84
+    },
+    {
+      "snapshot": "Current (2026-07-14)",
+      "maturity_label": "1 Mo",
+      "maturity_years": 0.0833333333333333,
+      "yield_pct": 3.73
+    },
+    {
+      "snapshot": "Current (2026-07-14)",
+      "maturity_label": "2 Mo",
+      "maturity_years": 0.1666666666666666,
+      "yield_pct": 3.82
+    },
+    {
+      "snapshot": "Current (2026-07-14)",
+      "maturity_label": "3 Mo",
+      "maturity_years": 0.25,
+      "yield_pct": 3.84
+    },
+    {
+      "snapshot": "Current (2026-07-14)",
+      "maturity_label": "6 Mo",
+      "maturity_years": 0.5,
+      "yield_pct": 3.95
+    },
+    {
+      "snapshot": "Current (2026-07-14)",
+      "maturity_label": "1 Yr",
+      "maturity_years": 1.0,
+      "yield_pct": 4.02
+    },
+    {
+      "snapshot": "Current (2026-07-14)",
+      "maturity_label": "2 Yr",
+      "maturity_years": 2.0,
+      "yield_pct": 4.18
+    },
+    {
+      "snapshot": "Current (2026-07-14)",
+      "maturity_label": "3 Yr",
+      "maturity_years": 3.0,
+      "yield_pct": 4.23
+    },
+    {
+      "snapshot": "Current (2026-07-14)",
+      "maturity_label": "5 Yr",
+      "maturity_years": 5.0,
+      "yield_pct": 4.31
+    },
+    {
+      "snapshot": "Current (2026-07-14)",
+      "maturity_label": "7 Yr",
+      "maturity_years": 7.0,
+      "yield_pct": 4.44
+    },
+    {
+      "snapshot": "Current (2026-07-14)",
+      "maturity_label": "10 Yr",
+      "maturity_years": 10.0,
+      "yield_pct": 4.58
+    },
+    {
+      "snapshot": "Current (2026-07-14)",
+      "maturity_label": "20 Yr",
+      "maturity_years": 20.0,
+      "yield_pct": 5.09
+    },
+    {
+      "snapshot": "Current (2026-07-14)",
+      "maturity_label": "30 Yr",
+      "maturity_years": 30.0,
+      "yield_pct": 5.08
+    }
+  ],
+  "steepness": [
+    {
+      "snapshot": "FY2022 year-end (2022-12-30)",
+      "y2": 4.41,
+      "y10": 3.88,
+      "y30": 3.97,
+      "spread10y2y": -0.5300000000000002,
+      "spread30y10y": 0.0900000000000003,
+      "inverted": true
+    },
+    {
+      "snapshot": "FY2023 year-end (2023-12-29)",
+      "y2": 4.23,
+      "y10": 3.88,
+      "y30": 4.03,
+      "spread10y2y": -0.35000000000000053,
+      "spread30y10y": 0.15000000000000036,
+      "inverted": true
+    },
+    {
+      "snapshot": "FY2024 year-end (2024-12-31)",
+      "y2": 4.25,
+      "y10": 4.58,
+      "y30": 4.78,
+      "spread10y2y": 0.33000000000000007,
+      "spread30y10y": 0.20000000000000018,
+      "inverted": false
+    },
+    {
+      "snapshot": "FY2025 year-end (2025-12-31)",
+      "y2": 3.47,
+      "y10": 4.18,
+      "y30": 4.84,
+      "spread10y2y": 0.7099999999999995,
+      "spread30y10y": 0.6600000000000001,
+      "inverted": false
+    },
+    {
+      "snapshot": "Current (2026-07-14)",
+      "y2": 4.18,
+      "y10": 4.58,
+      "y30": 5.08,
+      "spread10y2y": 0.40000000000000036,
+      "spread30y10y": 0.5,
+      "inverted": false
+    }
+  ],
+  "bonds": [
+    {
+      "label": "2Y Note",
+      "years": 2,
+      "couponRate": 0.0418,
+      "ytm": 0.0418,
+      "price": 100.00000000000004,
+      "macaulayDuration": 1.939417551996498,
+      "modifiedDuration": 1.8997135390307553,
+      "convexity": 4.603948639214648
+    },
+    {
+      "label": "5Y Note",
+      "years": 5,
+      "couponRate": 0.0431,
+      "ytm": 0.0431,
+      "price": 100.00000000000004,
+      "macaulayDuration": 4.551093599752218,
+      "modifiedDuration": 4.455086485979363,
+      "convexity": 23.219547827579834
+    },
+    {
+      "label": "10Y Note",
+      "years": 10,
+      "couponRate": 0.0458,
+      "ytm": 0.0458,
+      "price": 100.00000000000011,
+      "macaulayDuration": 8.133546377678776,
+      "modifiedDuration": 7.951457989714319,
+      "convexity": 75.78898937765635
+    },
+    {
+      "label": "30Y Bond",
+      "years": 30,
+      "couponRate": 0.0508,
+      "ytm": 0.0508,
+      "price": 99.99999999999972,
+      "macaulayDuration": 15.703478406774853,
+      "modifiedDuration": 15.314490351838161,
+      "convexity": 347.1942058297382
+    }
+  ],
+  "sensitivity": [
+    {
+      "label": "2Y Note",
+      "years": 2,
+      "-200bp": {
+        "actualPctChange": 3.893331651744516,
+        "durationOnlyPctChange": 3.799427078061511,
+        "durationConvexityPctChange": 3.891506050845804
+      },
+      "-100bp": {
+        "actualPctChange": 1.9229595034462355,
+        "durationOnlyPctChange": 1.8997135390307556,
+        "durationConvexityPctChange": 1.9227332822268288
+      },
+      "-50bp": {
+        "actualPctChange": 0.9556398534053724,
+        "durationOnlyPctChange": 0.9498567695153778,
+        "durationConvexityPctChange": 0.9556117053143961
+      },
+      "+50bp": {
+        "actualPctChange": -0.9441297420363521,
+        "durationOnlyPctChange": -0.9498567695153778,
+        "durationConvexityPctChange": -0.9441018337163595
+      },
+      "+100bp": {
+        "actualPctChange": -1.8769161829701624,
+        "durationOnlyPctChange": -1.8997135390307556,
+        "durationConvexityPctChange": -1.8766937958346823
+      },
+      "+200bp": {
+        "actualPctChange": -3.709112359947808,
+        "durationOnlyPctChange": -3.799427078061511,
+        "durationConvexityPctChange": -3.707348105277218
+      }
+    },
+    {
+      "label": "5Y Note",
+      "years": 5,
+      "-200bp": {
+        "actualPctChange": 9.393031504598733,
+        "durationOnlyPctChange": 8.910172971958726,
+        "durationConvexityPctChange": 9.374563928510323
+      },
+      "-100bp": {
+        "actualPctChange": 4.57345580059811,
+        "durationOnlyPctChange": 4.455086485979363,
+        "durationConvexityPctChange": 4.571184225117262
+      },
+      "-50bp": {
+        "actualPctChange": 2.256849293564371,
+        "durationOnlyPctChange": 2.2275432429896815,
+        "durationConvexityPctChange": 2.2565676777741563
+      },
+      "+50bp": {
+        "actualPctChange": -2.1987960222927105,
+        "durationOnlyPctChange": -2.2275432429896815,
+        "durationConvexityPctChange": -2.1985188082052067
+      },
+      "+100bp": {
+        "actualPctChange": -4.3411898714910375,
+        "durationOnlyPctChange": -4.455086485979363,
+        "durationConvexityPctChange": -4.338988746841464
+      },
+      "+200bp": {
+        "actualPctChange": -8.463121757868617,
+        "durationOnlyPctChange": -8.910172971958726,
+        "durationConvexityPctChange": -8.44578201540713
+      }
+    },
+    {
+      "label": "10Y Note",
+      "years": 10,
+      "-200bp": {
+        "actualPctChange": 17.529379140845418,
+        "durationOnlyPctChange": 15.90291597942864,
+        "durationConvexityPctChange": 17.418695766981767
+      },
+      "-100bp": {
+        "actualPctChange": 8.34385174655974,
+        "durationOnlyPctChange": 7.95145798971432,
+        "durationConvexityPctChange": 8.330402936602601
+      },
+      "-50bp": {
+        "actualPctChange": 4.072122573483351,
+        "durationOnlyPctChange": 3.97572899485716,
+        "durationConvexityPctChange": 4.07046523157923
+      },
+      "+50bp": {
+        "actualPctChange": -3.8826051781754773,
+        "durationOnlyPctChange": -3.97572899485716,
+        "durationConvexityPctChange": -3.8809927581350894
+      },
+      "+100bp": {
+        "actualPctChange": -7.585242645512329,
+        "durationOnlyPctChange": -7.95145798971432,
+        "durationConvexityPctChange": -7.572513042826038
+      },
+      "+200bp": {
+        "actualPctChange": -14.486295329940175,
+        "durationOnlyPctChange": -15.90291597942864,
+        "durationConvexityPctChange": -14.387136191875513
+      }
+    },
+    {
+      "label": "30Y Bond",
+      "years": 30,
+      "-200bp": {
+        "actualPctChange": 38.97834955359814,
+        "durationOnlyPctChange": 30.628980703676323,
+        "durationConvexityPctChange": 37.572864820271086
+      },
+      "-100bp": {
+        "actualPctChange": 17.213333258436737,
+        "durationOnlyPctChange": 15.314490351838161,
+        "durationConvexityPctChange": 17.050461380986853
+      },
+      "-50bp": {
+        "actualPctChange": 8.110861650458995,
+        "durationOnlyPctChange": 7.657245175919081,
+        "durationConvexityPctChange": 8.091237933206253
+      },
+      "+50bp": {
+        "actualPctChange": -7.241541949214316,
+        "durationOnlyPctChange": -7.657245175919081,
+        "durationConvexityPctChange": -7.223252418631908
+      },
+      "+100bp": {
+        "actualPctChange": -13.719989876083813,
+        "durationOnlyPctChange": -15.314490351838161,
+        "durationConvexityPctChange": -13.57851932268947
+      },
+      "+200bp": {
+        "actualPctChange": -24.74504741721887,
+        "durationOnlyPctChange": -30.628980703676323,
+        "durationConvexityPctChange": -23.68509658708156
+      }
+    }
+  ],
+  "portfolio": {
+    "weights": {
+      "2Y Note": 0.3,
+      "5Y Note": 0.3,
+      "10Y Note": 0.25,
+      "30Y Bond": 0.15
+    },
+    "duration": 6.191478057707339,
+    "convexity": 79.37342715891316,
+    "price": 100.00000000000001,
+    "sensitivity": [
+      {
+        "shift": "-200bp",
+        "actualPctChange": 14.215006165154051,
+        "durationOnlyPctChange": 12.38295611541468,
+        "durationConvexityPctChange": 13.970424658592943
+      },
+      {
+        "shift": "-100bp",
+        "actualPctChange": 6.616887516618749,
+        "durationOnlyPctChange": 6.19147805770734,
+        "durationConvexityPctChange": 6.588345193501906
+      },
+      {
+        "shift": "-50bp",
+        "actualPctChange": 3.1984066350306097,
+        "durationOnlyPctChange": 3.09573902885367,
+        "durationConvexityPctChange": 3.1949558128023114
+      },
+      {
+        "shift": "+50bp",
+        "actualPctChange": -2.9997603162247355,
+        "durationOnlyPctChange": -3.09573902885367,
+        "durationConvexityPctChange": -2.996522244905029
+      },
+      {
+        "shift": "+100bp",
+        "actualPctChange": -5.819740959129014,
+        "durationOnlyPctChange": -6.19147805770734,
+        "durationConvexityPctChange": -5.794610921912774
+      },
+      {
+        "shift": "+200bp",
+        "actualPctChange": -10.985001180412802,
+        "durationOnlyPctChange": -12.38295611541468,
+        "durationConvexityPctChange": -10.795487572236418
+      }
+    ]
+  },
+  "ytmSolverValidation": {
+    "bond": "10Y Note",
+    "trueYtm": 0.0608,
+    "priceAtTrueYtm": 88.88304718105746,
+    "recoveredYtm": 0.060799999999999944,
+    "roundTripErrorBp": 5.551115123125783e-13
+  }
+}
